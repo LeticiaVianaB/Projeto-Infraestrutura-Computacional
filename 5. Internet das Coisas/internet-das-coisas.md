@@ -14,6 +14,16 @@ Circuito montado no Tinkercad:
 
 Foram documentados três casos de teste: normal, atenção e crítico. Cada caso registra a temperatura aplicada, o comportamento esperado (LED, LCD e buzzer), o resultado observado e uma captura de tela. Observação: no Tinkercad, a temperatura do sensor TMP36 é alterada manualmente, pelo controle do próprio componente, durante os testes, simulando o aquecimento e o resfriamento da sala.
 
+Casos de teste:
+
+<img width="1112" height="335" alt="image" src="https://github.com/user-attachments/assets/712b73f9-00aa-43f7-aaa2-9b2bd6699610" />
+
+
+
+
 
 Link Tinckercad:
 https://www.tinkercad.com/things/curKcDW02ND-copy-of-esquema-de-circuito/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fthings%2FcurKcDW02ND-copy-of-esquema-de-circuito
+
+
+
