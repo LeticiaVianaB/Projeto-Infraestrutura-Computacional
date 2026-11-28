@@ -1,2 +1,2 @@
 Link Tinckercad:
-https://www.tinkercad.com/things/k2MvqTy2K7L-esquema-de-circuito-2/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fall
+https://www.tinkercad.com/things/curKcDW02ND-copy-of-esquema-de-circuito/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fthings%2FcurKcDW02ND-copy-of-esquema-de-circuito
