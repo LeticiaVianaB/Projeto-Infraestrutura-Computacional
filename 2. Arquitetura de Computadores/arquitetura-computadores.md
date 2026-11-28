@@ -4,3 +4,7 @@ Foram estabelecidos três perfis de computador. O perfil administrativo atende E
 
 
 Total: 32 desktops, 8 notebooks e 1 servidor principal. Os outros 5 funcionários (coordenação de campo e plantão) utilizam equipamentos compartilhados.
+
+Orçamento estimado dos equipamentos:
+
+<img width="900" height="578" alt="image" src="https://github.com/user-attachments/assets/193fceec-9813-41fe-aa8b-0e13b91068e4" />
