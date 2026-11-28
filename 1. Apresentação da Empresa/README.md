@@ -3,4 +3,5 @@ O projeto planeja computadores, sistemas operacionais, rede e monitoramento de t
 Organização resumida:
 
 
+
 Objetivo: garantir que os serviços oferecidos aos clientes (sites, e-mails, VPS e backups) tenham alta disponibilidade, e que as equipes internas trabalhem com segurança e comunicação estável entre as unidades.
