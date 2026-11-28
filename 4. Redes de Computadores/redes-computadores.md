@@ -1,4 +1,5 @@
-A rede cobre a matriz e as duas filiais do cenário escolhido. Cada unidade tem uma planta com os pontos de rede. A topologia mostra roteadores, switches, pontos de acesso, servidores e as ligações entre eles, incluindo o link de internet redundante do data center. Foram criadas redes separadas para o uso corporativo, os servidores, os visitantes e a IoT. As filiais se conectam à matriz por VPN site-to-site. O planejamento apresenta endereçamento IPv4, portas, Wi-Fi, cabeamento, equipamentos, orçamento e etapas de implantação. Resumo do plano de endereçamento (exemplo):
+A rede cobre a matriz e as duas filiais do cenário escolhido. Cada unidade tem uma planta com os pontos de rede. A topologia mostra roteadores, switches, pontos de acesso, servidores e as ligações entre eles, incluindo o link de internet redundante do data center. Foram criadas redes separadas para o uso corporativo, os servidores, os visitantes e a IoT. As filiais se conectam à matriz por VPN site-to-site. O planejamento apresenta endereçamento IPv4, portas, Wi-Fi, cabeamento, equipamentos, orçamento e etapas de implantação. Resumo do plano de endereçamento (exemplo):  
+
 
 <img width="629" height="244" alt="image" src="https://github.com/user-attachments/assets/d715066f-7fff-4ec7-8f1d-70266804d452" />
 
