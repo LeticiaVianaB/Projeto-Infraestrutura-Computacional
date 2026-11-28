@@ -1,1 +1,2 @@
-
+Os computadores usarão sistemas compatíveis com ERP, escritório, telefonia IP e periféricos. Estações administrativas e de atendimento usarão Windows 11 Pro, e os notebooks da equipe técnica poderão usar Linux (Ubuntu) com acesso por SSH aos ambientes de teste. O servidor principal usará Linux ou Windows Server, conforme o serviço, para autenticação, DNS, arquivos, sistema de chamados e backup.
+Existem grupos de acesso por local e departamento (por exemplo, Suporte-SP, Suporte-FLN, Infra-POA e Financeiro); usuários comuns não recebem permissão administrativa. Somente a equipe de infraestrutura acessa os painéis dos servidores de hospedagem, com autenticação em dois fatores. O plano inclui atualizações, antivírus, registros (logs), backup e restauração.
