@@ -2,6 +2,8 @@ A KingHost é uma empresa do setor de tecnologia, especializada em hospedagem de
 O projeto planeja computadores, sistemas operacionais, rede e monitoramento de temperatura para as três unidades. A solução deve permitir trabalho administrativo, atendimento aos clientes, comunicação entre locais, acesso seguro aos sistemas internos e acompanhamento do ambiente crítico onde ficam os servidores de hospedagem.
 Organização resumida:
 
+<img width="676" height="164" alt="image" src="https://github.com/user-attachments/assets/46c5ae4c-ea49-4b00-877a-14a6c3731ffa" />
+
 
 
 Objetivo: garantir que os serviços oferecidos aos clientes (sites, e-mails, VPS e backups) tenham alta disponibilidade, e que as equipes internas trabalhem com segurança e comunicação estável entre as unidades.
