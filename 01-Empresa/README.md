@@ -30,3 +30,7 @@ Garantir que os serviços oferecidos aos clientes (sites, e-mails, VPS e backups
 ## Organograma
  
 ![Organograma da HostTarget](organograma.png)
+
+## Tabela-mestra
+ 
+A planilha `tabela-mestra.xlsx` reúne os dados-base do projeto: unidades, funcionários por unidade, áreas e perfis de computador. Os demais módulos do projeto usam esses números como ponto de partida.
