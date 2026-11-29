@@ -23,6 +23,9 @@ Figuras desta seção:
 
 Topologia da rede:
 
+<img width="995" height="472" alt="image" src="https://github.com/user-attachments/assets/57518fd0-186a-4785-9f4c-255bb6fce59c" />
+
+
 Planta da matriz desenhada no Packet Tracer:
 
 Planta das filiais desenhadas no Packet Tracer:
