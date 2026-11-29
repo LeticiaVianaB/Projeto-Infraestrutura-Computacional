@@ -36,7 +36,7 @@ Os valores de custo são de referência e devem ser atualizados antes de uma imp
  
 ## Como navegar
  
-Cada pasta tem um `README.md` que explica o conteúdo e como ele se liga às outras partes. A ordem sugerida de leitura é a das pastas: da empresa (01) até o protótipo de IoT (05) e as referências (07).
+Cada pasta tem um `README.md` que explica o conteúdo. A ordem sugerida de leitura é a das pastas: da 01-Empresa (01) até o protótipo de 05-IoT (05).
  
 Os arquivos editáveis (planilhas, `.ino` e arquivos de origem dos desenhos) ficam junto das versões exportadas (imagens e PDFs).
  
@@ -50,12 +50,9 @@ Os arquivos editáveis (planilhas, `.ino` e arquivos de origem dos desenhos) fic
 - Markdown, para a documentação do repositório.
 - Word, para documentação do projeto.
 
-### **Última atualização:** 29/11/2026
-
 ## Links
  
 - Protótipo no Tinkercad: ver [05-IoT/link-tinkercad.txt](05-IoT/link-tinkercad.txt)
 - Vídeo final: (adicionar o link do vídeo)
-## Observação
- 
-Este é um projeto acadêmico. A empresa, os valores e os prazos são fictícios ou de referência.
+
+### **Última atualização:** 29/11/2026
