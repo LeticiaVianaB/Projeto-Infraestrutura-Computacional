@@ -55,7 +55,7 @@ No Tinkercad, a temperatura do sensor TMP36 é alterada manualmente, pelo contro
  
 ## Como reproduzir
  
-1. Abra o link do protótipo no Tinkercad, que está em [link-tinkercad.md](link-tinkercad.md).
+1. Abra o link do protótipo no Tinkercad, que está em [link-tinkercad.md](link-tinkercad.txt).
 2. Clique em **Iniciar simulação**.
 3. Clique no sensor TMP36 e arraste o controle de temperatura pelas três faixas.
 4. Observe o LCD, os LEDs e o som do buzzer em cada faixa.
