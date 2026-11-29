@@ -16,6 +16,8 @@ https://www.microsoft.com/pt-br/security/pricing/small-medium-business-no-teams
 https://learn.microsoft.com/pt-br/answers/questions/5358127/a-quanto-sairia-o-valor-de-25-novas-licen-as-para 
  
 https://learn.microsoft.com/pt-br/windows/whats-new/windows-11-requirements 
+
+https://www.markdownguide.org/getting-started/
  
 https://www.hdstorage.com.br/raid 
  
