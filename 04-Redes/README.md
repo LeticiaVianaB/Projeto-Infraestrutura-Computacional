@@ -11,6 +11,8 @@ Esta pasta traz o projeto de rede que conecta a matriz em Campinas e as filiais 
 ## Topologia
  
 ![Topologia da rede](imagens/topologia-geral.png)
+
+### Arquivo editável da Topologia no Packet Tracer em `topologia-geral.pkt`
  
 ## Plantas
  
