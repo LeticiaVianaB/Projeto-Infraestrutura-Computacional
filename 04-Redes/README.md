@@ -30,7 +30,7 @@ Esta pasta traz o projeto de rede que conecta a matriz em Campinas e as filiais 
  
 ## Plano de endereçamento
  
-Resumo do plano (exemplo).
+Resumo do plano (exemplo). O detalhamento está em `enderecamentos-e-orcamento.xlsx`.
  
 | Rede | VLAN | Faixa IPv4 | Uso |
 |---|---|---|---|
