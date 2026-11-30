@@ -53,6 +53,6 @@ Os arquivos editáveis (planilhas, `.ino` e arquivos de origem dos desenhos) fic
 ## Links
  
 - Protótipo no Tinkercad: ver [05-IoT/link-tinkercad.txt](05-IoT/link-tinkercad.txt)
-- Vídeo final: (adicionar o link do vídeo)
+- Vídeo final: https://www.youtube.com/watch?v=zzKnn6MFpdI
 
 ### **Última atualização:** 29/11/2026
