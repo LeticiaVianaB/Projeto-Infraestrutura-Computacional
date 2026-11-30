@@ -38,8 +38,8 @@ Resumo do plano (exemplo). O detalhamento está em `enderecamentos-e-orcamento.x
 | Servidores | 20 | 172.16.20.0/24 | Servidor principal e backup |
 | Visitantes | 30 | 172.16.30.0/24 | Wi-Fi para visitantes |
 | IoT | 40 | 172.16.40.0/24 | Sensor de temperatura, display e alarme da sala de servidores |
-| Filial BH | 50 | 172.17.0.0/24 | Estações da filial |
-| Filial SSA | 60 | 172.18.0.0/24 | Estações da filial |
+| Filial BH | 50 | 172.17.50.0/24 | Estações da filial |
+| Filial SSA | 60 | 172.18.60.0/24 | Estações da filial |
  
 ## Wi-Fi
  
